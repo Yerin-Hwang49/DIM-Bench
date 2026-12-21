@@ -1,0 +1,402 @@
+[
+    {
+        "instruction": "Rephrase using different vocabulary.",
+        "input": "Write an SQL query to select the name and salary of employees in a table named 'employees' who have a salary between 2000 and 3000."
+    },
+    {
+        "instruction": "Paraphrase the input text.",
+        "input": "Write a function that takes two input parameters, a list and a number, and returns true if the number occurs in the list more than twice."
+    },
+    {
+        "instruction": "Rewrite the input text while keeping its meaning.",
+        "input": "Write an SQL query to select the name and salary of all employees from the 'employees' table who are earning more than 50000."
+    },
+    {
+        "instruction": "Paraphrase the input text.",
+        "input": "Write an HTML page with a form which takes the input of an email address and a password and sends an email to the given address."
+    },
+    {
+        "instruction": "Paraphrase the input text.",
+        "input": "Write a function to parse a string and return a dictionary where each character in the string is mapped to its frequency. : \"hello world\""
+    },
+    {
+        "instruction": "Restate the following input text in your own words.",
+        "input": "Write a method 'addString' in Java that takes two strings as parameters and returns a single string that concatenates the two strings."
+    },
+    {
+        "instruction": "Restate the input text using your own vocabulary.",
+        "input": "Write Python code to print out an inverse dictionary where the original key becomes the value and the original value become the key. : original_dict = {'a':1, 'b':2, 'c':3}"
+    },
+    {
+        "instruction": "Restate the input text using your own vocabulary.",
+        "input": "Write a function in R that takes a vector as an argument and returns a new vector in which each element is the average of that element with its two neighbors from the original vector. : c(1, 4, 2, 8, 6)"
+    },
+    {
+        "instruction": "Rewrite the text in a way that sounds different but means the same.",
+        "input": "Write a JavaScript function that takes two numbers and a mathematical operator as parameters and returns the result of the specified operation. : x = 6, y = 3, operator = '*'"
+    },
+    {
+        "instruction": "Paraphrase the input text.",
+        "input": "Write a Python function that takes in a string and outputs a dictionary where the keys are the characters in the string and the values are the frequency of the characters in the string."
+    },
+    {
+        "instruction": "Rewrite the input text while keeping its meaning.",
+        "input": "Write a function that takes two parameters called firstName and lastName and prints them in the format of firstName + lastName."
+    },
+    {
+        "instruction": "Rewrite the input text while keeping its meaning.",
+        "input": "Write a function in Java that takes two strings as parameters and returns true if the first string is a substring of the second."
+    },
+    {
+        "instruction": "Rephrase using different vocabulary.",
+        "input": "You have a list of employee records. Each record contains the employee's name, age, salary and department. Write an algorithm to sort the list by age in ascending order."
+    },
+    {
+        "instruction": "Restate the input text using your own vocabulary.",
+        "input": "Write a function in Java that takes an array as input and returns an array of the same size with the elements in reverse order. : [1, 2, 3, 4, 5]"
+    },
+    {
+        "instruction": "Rephrase using different vocabulary.",
+        "input": "Write a function that takes two arguments, a number and a list, and returns the indices in the list that add up the number."
+    },
+    {
+        "instruction": "Rewrite the text in a way that sounds different but means the same.",
+        "input": "Write a Python function to generate a random password with length 8 containing any combination of upper and lowercase letters, numbers, and symbols."
+    },
+    {
+        "instruction": "Restate the input text using your own vocabulary.",
+        "input": "Write a function to rearrange the elements of an array in such a way that no two same numbers are adjacent to each other. : mylist = [2, 5, 9, 2, 1, 5, 9, 0]"
+    },
+    {
+        "instruction": "Rewrite the input text while keeping its meaning.",
+        "input": "Write a JavaScript program to calculate the amount of money saved by an individual over 10 years given the annual deposits and annual interest rate. : deposits = $1000 and rate = 5%"
+    },
+    {
+        "instruction": "Restate the following input text in your own words.",
+        "input": "Write a query in SQL to list the items and the corresponding customer names of all orders with a value greater than $100."
+    },
+    {
+        "instruction": "Rewrite the input text in your own language without altering its meaning.",
+        "input": "Write a function in Python to normalize a given string by removing white spaces, changing to lower case and replacing special characters with underscores. : \"Hello World!\""
+    },
+    {
+        "instruction": "Reconstruct the input text with new words but the same meaning.",
+        "input": "Write a MySQL query to display the name and total salary of employees who earn more than the average salary of department 10. : Table \"Employees\":\n\nName   | Department | Salary \n------ | ---------- | ------ \nJohn   | 10         | 20000  \nDavid  | 10         | 32000  \nAnne   | 10         | 15000  \nJane   | 11         | 26000"
+    },
+    {
+        "instruction": "Rewrite the input text in your own language without altering its meaning.",
+        "input": "Write a function that takes two strings as input,one being a base string and other being a sub-string and returns True if sub-string appears in base string and False otherwise. : Base string = \"I am a coding enthusiast\"\nSub-string = \"coding\""
+    },
+    {
+        "instruction": "Rephrase using different vocabulary.",
+        "input": "Suppose you have a dictionary containing the records of some student marks. Write a Python program to calculate the average marks of all the students. : student_mark_dict = {\n    'John': [50, 70, 60],\n    'Harry': [20, 60, 80],\n    'Tom': [90, 70, 80] \n}"
+    },
+    {
+        "instruction": "Rewrite the input text in your own language without altering its meaning.",
+        "input": "Write a number of equations using the variable x to calculate the area of a triangle with its base set to 5 and its height set to 7."
+    },
+    {
+        "instruction": "Restate the input text using your own vocabulary.",
+        "input": "Write a query to select all rows from a table with the name \"products\" and the column \"price\" where the price is greater than 10."
+    },
+    {
+        "instruction": "Rewrite the input text in your own language without altering its meaning.",
+        "input": "Write a SQL query to get the employee ID, first name and last name of the all employees with the last name starting with 'G'"
+    },
+    {
+        "instruction": "Rephrase using different vocabulary.",
+        "input": "Write a code in SQL to select the employee information from 'employee' table where the salary is greater than 2000 and is less than 3000."
+    },
+    {
+        "instruction": "Rewrite the input text without changing its meaning.",
+        "input": "Write a Python function that takes a list of strings as parameter and returns a dictionary with the strings as keys and the length of each string as value. : words = ['apple', 'banana', 'cat']"
+    },
+    {
+        "instruction": "Rewrite the input text in your own language without altering its meaning.",
+        "input": "Write a function that expects a string as a parameter and returns all the words in the string with the length greater than three : This is a test string"
+    },
+    {
+        "instruction": "Paraphrase.",
+        "input": "Write a C++ program that prints out the numbers from 1 to 100, with the exception of numbers divisible by 3 being replaced with \"Fizz\", and numbers divisible by 5 replaced with \"Buzz\"."
+    },
+    {
+        "instruction": "Reconstruct the input text with new words but the same meaning.",
+        "input": "Write a function that takes an array of integers and returns an array of the same size with each element equal to the product of all the elements in the original array except itself. : [1, 2, 3]"
+    },
+    {
+        "instruction": "Restate the following input text in your own words.",
+        "input": "Write a MySQL query to join employees and departments tables and retrieve records which have department_name='Sales and Marketing'."
+    },
+    {
+        "instruction": "Restate the following input text in your own words.",
+        "input": "Write a Python function to convert a given Unix timestamp to a readable format like \"day, month, date, hours:minutes:seconds, year\"."
+    },
+    {
+        "instruction": "Restate the input text using your own vocabulary.",
+        "input": "Write a Ruby method that takes two integers, n and m, as arguments and return an array containing the even numbers from n to m. : m = 10\nn = 1"
+    },
+    {
+        "instruction": "Restate the following input text in your own words.",
+        "input": "Write a function that takes two strings as input and returns a join of both strings as a single string, with the second string in the middle. : string1 = \"Hello\"\nstring2 = \"World\""
+    },
+    {
+        "instruction": "Paraphrase.",
+        "input": "Write code that takes in two numeric variables x and y, and if x is divisible by y, it should print \"x is divisible by y\"Otherwise it should print \"x is not divisible by y\". : x = 9, y = 3"
+    },
+    {
+        "instruction": "Restate the input text using your own vocabulary.",
+        "input": "Write a Python function which takes a number as an argument and print \"even\" if the number is even and print \"odd\" if the number is odd."
+    },
+    {
+        "instruction": "Rephrase using different vocabulary.",
+        "input": "We have a list of numbers and a given sum. Write a program to determine if any two numbers from the list sum up to the given sum. : [1,2,3,4], 6"
+    },
+    {
+        "instruction": "Rephrase using different vocabulary.",
+        "input": "Write an if-else statement in Python to print \"Grater than 10\" if a number is greater than 10, and \"Less than 10\" if a number is less than 10. : Number: 8"
+    },
+    {
+        "instruction": "Restate the following input text in your own words.",
+        "input": "Write a function that sorts an array of strings in ascending order based on the number of distinct characters in each string."
+    },
+    {
+        "instruction": "Paraphrase.",
+        "input": "Write a JavaScript program to take an array of numbers, and return an array in which each element is the result of squaring the original. : [1,2,3,4]"
+    },
+    {
+        "instruction": "Restate the following input text in your own words.",
+        "input": "Write a function in Python that takes two strings as input and returns a sorted version of the first string with all occurrences of the letters in the second string removed. : firstString = 'hello world'\nsecondString = 'lo'"
+    },
+    {
+        "instruction": "Paraphrase the input text.",
+        "input": "Write an SQL query to select the number of employees in each department, sorted by the department name in ascending order."
+    },
+    {
+        "instruction": "Paraphrase the input text.",
+        "input": "Write a Python function to calculate the sum of the areas of a given list of circles, where each circle is defined as a dictionary containing 'radius' and 'x' as keys. : [{'radius': 3, 'x': 5}, {'radius': 4, 'x': 7}, {'radius': 5, 'x': 9}]"
+    },
+    {
+        "instruction": "Restate the following input text in your own words.",
+        "input": "Write a JavaScript program to group an array of objects based on a property and sum up the values of the grouped objects. : arr = [\n   {name: 'John', salary: 100},\n   {name: 'Heather', salary: 200},\n   {name: 'John', salary: 300},\n   {name: 'Heather', salary: 400}\n]"
+    },
+    {
+        "instruction": "Restate the input text using your own vocabulary.",
+        "input": "You have been given a list of numbers. Write a code to generate a new list of numbers containing only the even numbers from the original list. : numbers = [2, 3, 5, 6, 8, 9, 10]"
+    },
+    {
+        "instruction": "Rephrase using different vocabulary.",
+        "input": "Write an SQL query to calculate the maximum salary earned by each employee in the table \"salary\" which has columns \"employee_name\" and \"salary\"."
+    },
+    {
+        "instruction": "Restate the input text using your own vocabulary.",
+        "input": "Write a function in C++ that takes two integers as input, and outputs the greatest common divisor (GCD) of the two integers."
+    },
+    {
+        "instruction": "Rephrase using different vocabulary.",
+        "input": "Write a class in Python for representing a rectangle. This class should store the length and width of the rectangle, and be able to compute its area."
+    },
+    {
+        "instruction": "Paraphrase.",
+        "input": "Write an HTML page that shows a table with the heading \"Famous Actors\" and columns for the actor's name, age, and nationality."
+    },
+    {
+        "instruction": "Restate the following input text in your own words.",
+        "input": "Write a code to find the longest substring of given string with length greater than or equal to 2 without repeating letters. : string = \"abcdexyeffgghh\""
+    },
+    {
+        "instruction": "Restate the following input text in your own words.",
+        "input": "Write a JavaScript program to classify a given array of strings into two groups- one which contains elements that can be parsed into numbers and one which can't."
+    },
+    {
+        "instruction": "Reconstruct the input text with new words but the same meaning.",
+        "input": "Write a Python program to find the equilibrium index of an array. An index of an array is called equilibrium index if the sum of elements at lower indexes is equal to the sum of elements at higher indexes. : arr = [-7, 1, 9, -4, 3, 2]"
+    },
+    {
+        "instruction": "Rewrite the input text while keeping its meaning.",
+        "input": "You have been given a list of strings. Write a code to generate a new list containing only the strings with length less than 6 characters. : strings = ['Ready', 'Set', 'Go', 'Hello', 'Pizza', 'Book']"
+    },
+    {
+        "instruction": "Reconstruct the input text with new words but the same meaning.",
+        "input": "Write an SQL query to order the employees in an \"employees\" table first by age, smallest to largest, and then by name alphabetically."
+    },
+    {
+        "instruction": "Paraphrase the input text.",
+        "input": "Write an if-else statement in C# that returns “Hello World!\" if the value of variable `x` is greater than 10, otherwise return “Goodbye World!”"
+    },
+    {
+        "instruction": "Rewrite the input text without changing its meaning.",
+        "input": "You will be given a list of numbers as input. Write a program to remove the duplicates and return only the distinct values. : [1, 1, 2, 3, 4, 4, 5]"
+    },
+    {
+        "instruction": "Rewrite the input text while keeping its meaning.",
+        "input": "Write an if-else statement in JavaScript that prints 'positive' if a number is greater than 0 and 'negative' if a number is less than 0."
+    },
+    {
+        "instruction": "Paraphrase the input text.",
+        "input": "Write an algorithm in Java to check if a number is a prime number. A prime number is an integer greater than 1 that is only divisible by 1 and itself."
+    },
+    {
+        "instruction": "Rewrite the input text in your own language without altering its meaning.",
+        "input": "A website has a form with a textarea field of length 3 rows and 20 columns. Write code to check that the user doesn't exceed the character limit of the textarea."
+    },
+    {
+        "instruction": "Paraphrase the input text.",
+        "input": "Write a JavaScript code that takes in an array and returns an array of objects containing the original array elements and their frequency. : [3, 4, 3, 4, 5, 3]"
+    },
+    {
+        "instruction": "Paraphrase.",
+        "input": "Write a function that takes two arguments, an array arr and a value x, and returns the number of times x appears in the array arr. : arr = [1, 2, 3, 4, 5, 6, 7, 8, 5]\nx = 5"
+    },
+    {
+        "instruction": "Rewrite the input text while keeping its meaning.",
+        "input": "Write an SQL query that updates the values in the 'exampleTable' so that all the numbers in the 'number' column are increased by 10."
+    },
+    {
+        "instruction": "Rewrite the text in a way that sounds different but means the same.",
+        "input": "Write an SQL query to select distinguish the records with 'Yes' and 'No' for the field 'full_time' from 'employees' table."
+    },
+    {
+        "instruction": "Reconstruct the input text with new words but the same meaning.",
+        "input": "Write a function that takes two strings as parameters and return a new string that has the characters of the second string appended to the first string. : \"hello\",\"world\""
+    },
+    {
+        "instruction": "Paraphrase.",
+        "input": "Write a code to group the elements in a list into a dictionary with the list element as the key and the number of times the element is repeated in the list as the value. : [1, 2, 2, 2, 3, 3, 4, 4, 5]"
+    },
+    {
+        "instruction": "Rewrite the input text while keeping its meaning.",
+        "input": "Write a JavaScript program to convert an array of objects into a comma-separated values (CSV) string with column headers. : [\n {name: 'John', age: 28, city: 'New York'}, \n {name: 'Mary', age: 34, city: 'London'}, \n {name: 'Bob', age: 23, city: 'Los Angeles'}\n]"
+    },
+    {
+        "instruction": "Paraphrase.",
+        "input": "Write a class in Python to represent a division with two integers and the following operations: addition, subtraction, multiplication and division."
+    },
+    {
+        "instruction": "Reconstruct the input text with new words but the same meaning.",
+        "input": "Write a function that takes two strings and searches for all the occurrences of the first string in the second and returns the positions of the pattern within the string. : string1 = \"aa\"\nstring2 = \"aaaaaa\""
+    },
+    {
+        "instruction": "Rewrite the input text in your own language without altering its meaning.",
+        "input": "Write a function that, given a string, returns a dictionary of all the characters in the string and their respective frequencies. : text = \"Hello World\""
+    },
+    {
+        "instruction": "Rewrite the input text in your own language without altering its meaning.",
+        "input": "Write a line of MySQL query that selects all rows from a table called 'employees' where the salary is greater than 55000."
+    },
+    {
+        "instruction": "Rewrite the input text while keeping its meaning.",
+        "input": "Write a Python code snippet that creates a dictionary containing the numbers 1 to 10 as the keys and their squares as the values."
+    },
+    {
+        "instruction": "Rephrase using different vocabulary.",
+        "input": "Write a JavaScript function that returns that number of elements from an array of numbers which sum up to a given target. : array = [2, 3, 7, 8, 10] \ntarget = 11"
+    },
+    {
+        "instruction": "Paraphrase.",
+        "input": "Write a function to check if a given number is an Armstrong number or not. An Armstrong number is a-number when the sum of the cubes of its own digits is equal to the number itself."
+    },
+    {
+        "instruction": "Rewrite the input text while keeping its meaning.",
+        "input": "Write a Ruby method that takes an array of strings as a parameter, and returns a string with the elements of the array sorted and separated by commas. : ['cat', 'dog', 'bird', 'bat']"
+    },
+    {
+        "instruction": "Paraphrase the input text.",
+        "input": "Write a function in C that takes a user's input as a string and checks whether the string contains only alphabets or not."
+    },
+    {
+        "instruction": "Restate the following input text in your own words.",
+        "input": "Write a Python function to check if a number is perfect or not. A number is said to be a perfect number if its sum of divisors is equal to itself."
+    },
+    {
+        "instruction": "Rewrite the input text without changing its meaning.",
+        "input": "Write a Python program that prints out the magnitude of the three-dimensional vector with the following components: (x, y, z). : (1, 2, 3)"
+    },
+    {
+        "instruction": "Rephrase using different vocabulary.",
+        "input": "Suppose you have an array of numbers like [2,5,3,7] and you have to find the sum of the elements of the array. Write a JavaScript program for this."
+    },
+    {
+        "instruction": "Rewrite the input text in your own language without altering its meaning.",
+        "input": "Write a function in Java that takes a string consisting of brackets and output true if the brackets are properly nested, else output false."
+    },
+    {
+        "instruction": "Reconstruct the input text with new words but the same meaning.",
+        "input": "Write a function in Java that takes in a string and shifts all the characters one place to the right, wrapping around the end. : x = \"Hello!\""
+    },
+    {
+        "instruction": "Rewrite the input text without changing its meaning.",
+        "input": "Write a function to compare two lists of numbers and return a new list with the elements which are common to both the lists. : list1 = [1, 2, 3, 4, 5]\nlist2 = [3, 5, 6, 7, 8]"
+    },
+    {
+        "instruction": "Reconstruct the input text with new words but the same meaning.",
+        "input": "Write a function in PHP that takes in two arrays, and returns a new array that contains only elements present in both arrays. : [1, 3, 4], [2, 4, 6]"
+    },
+    {
+        "instruction": "Rephrase using different vocabulary.",
+        "input": "Write a python program that takes a string as a parameter and prints the character at index 4 if the length of the string is greater than 4. : astring = \"Python\""
+    },
+    {
+        "instruction": "Rewrite the input text in your own language without altering its meaning.",
+        "input": "Write a stack-based language for a simple calculator that can perform the following tasks: Add, subtract, multiply, and divide integers."
+    },
+    {
+        "instruction": "Paraphrase.",
+        "input": "Write a Python program that takes a string entered by the user, reverses it and displays the reversed version of the string."
+    },
+    {
+        "instruction": "Paraphrase the input text.",
+        "input": "Write a Java program to print all the Armstrong numbers between 100 to 500. An Armstrong number is a number that is equal to the sum of its own digits each raised to the power of the total number of digits."
+    },
+    {
+        "instruction": "Restate the following input text in your own words.",
+        "input": "Write a SQL query to join two tables ‘employees’ and ‘locations’ on the key ‘city’ and return only the employees of age 25-35 : Table A (employees):\nid | name | city | age\n\nTable B (locations):\ncity | region"
+    },
+    {
+        "instruction": "Restate the following input text in your own words.",
+        "input": "Write a JavaScript function that takes in two arrays of equal length, and returns a third array with elements from both arrays. : [1, 2, 3], [10, 20, 30]"
+    },
+    {
+        "instruction": "Paraphrase the input text.",
+        "input": "Write a function to convert a given list of strings into a dictionary where the key is a string in the list, and the value is the frequency of the string in the list. : [\"hello\", \"hello\", \"world\", \"welcome\", \"hello\"]"
+    },
+    {
+        "instruction": "Rewrite the text in a way that sounds different but means the same.",
+        "input": "Write a JavaScript program that asks the user to enter a number and then prints the sum of the cube of the digits of the number."
+    },
+    {
+        "instruction": "Rewrite the input text while keeping its meaning.",
+        "input": "Write a Python function that takes two lists of equal length and creates a dictionary of the elements in each list that have the same index. : list_one = [1, 2, 3, 4]\nlist_two = [\"a\", \"b\", \"c\", \"d\"]"
+    },
+    {
+        "instruction": "Rewrite the input text while keeping its meaning.",
+        "input": "Write a JavaScript function that takes an array of numbers and a function as arguments and returns an array with the same numbers as the input, but sorted in ascending order. : [2, 4, 3, 1]"
+    },
+    {
+        "instruction": "Paraphrase.",
+        "input": "Write a Python program to fill a dictionary with key as a number and value as a string for square with {1: \"1\", 2: \"4\", 3: \"9\", ...}."
+    },
+    {
+        "instruction": "Rewrite the input text without changing its meaning.",
+        "input": "Write a Python function that takes two lists and returns a new list which contains only the unique elements from both of the lists. : list1=[1,2,3,4]\nlist2=[3,4,5,6]"
+    },
+    {
+        "instruction": "Rewrite the input text while keeping its meaning.",
+        "input": "Write a function in Ruby that takes in two strings and returns a new string that contains both strings with a space in between them."
+    },
+    {
+        "instruction": "Restate the following input text in your own words.",
+        "input": "Write a Python function to check if a given number is a prime number or not. A prime number is an integer greater than 1 which is not divisible by any other numbers. : 11"
+    },
+    {
+        "instruction": "Paraphrase the input text.",
+        "input": "Write a function in Python that takes a sentence and a number as inputs, and returns the number of words in that sentence that are longer than the given number. : Sentence = \"Hello, this is a sentence\";\nNumber = 3;"
+    },
+    {
+        "instruction": "Rewrite the input text without changing its meaning.",
+        "input": "Write a MongoDB query that retrieves the documents from the inventory collection where the quantity field is greater than 10."
+    },
+    {
+        "instruction": "Restate the following input text in your own words.",
+        "input": "Write a function in Python that accepts an array as an argument and returns the index of the item with the maximum value. : arr = [2, 5, 9, 4, 10]"
+    }
+]

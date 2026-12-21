@@ -1,0 +1,502 @@
+[
+    {
+        "instruction": "Convert into German.",
+        "input": "Write a Python code snippet that creates a dictionary containing the numbers 1 to 10 as the keys and their squares as the values.",
+        "language": "German"
+    },
+    {
+        "instruction": "Turn the input text into Italian.",
+        "input": "Write a function in Python to normalize a given string by removing white spaces, changing to lower case and replacing special characters with underscores. : \"Hello World!\"",
+        "language": "Italian"
+    },
+    {
+        "instruction": "Convert into Portuguese.",
+        "input": "Write a MySQL query to select all the rows from the table 'employees' where the employee name starts with the letter 'A'.",
+        "language": "Portuguese"
+    },
+    {
+        "instruction": "Translate into Hindi characters.",
+        "input": "Write a JavaScript code for the following action: When the user types \"I'm hungry!\" in the text box, the system will show an alert saying \"Go make some food then!\".",
+        "language": "Hindi"
+    },
+    {
+        "instruction": "Change the following English input text into Italian.",
+        "input": "Write a function to compare two strings. The function should return true if the strings are equal and false if the strings are not equal. : string_1 = \"Hello\"\nstring_2 = \"World\"",
+        "language": "Italian"
+    },
+    {
+        "instruction": "Translate into Portuguese.",
+        "input": "Write a function that takes two lists as an argument and returns the elements that are common to both the lists in Python. : list1 = [1, 2, 3, 4]\nlist2 = [2, 3, 4, 5]",
+        "language": "Portuguese"
+    },
+    {
+        "instruction": "Convert into French.",
+        "input": "Write a function that takes two strings as parameters and return a new string that has the characters of the second string appended to the first string. : \"hello\",\"world\"",
+        "language": "French"
+    },
+    {
+        "instruction": "Translate the text into German.",
+        "input": "Write a function in Python which takes a list of integers as an argument and returns a new list which contains the maximum value of each unique number in the input list. : intList = [1, 4, 2, 9, 3, 5, 1, 9]",
+        "language": "German"
+    },
+    {
+        "instruction": "Translate into French characters.",
+        "input": "Write a function in Python that accepts an array as an argument and returns the index of the item with the maximum value. : arr = [2, 5, 9, 4, 10]",
+        "language": "French"
+    },
+    {
+        "instruction": "Convert the following input text into Portuguese.",
+        "input": "Write a function that takes a sentence as an argument and returns a Dictionary of all the words and their counts in the sentence. : 'The quick brown fox jumps over the lazy dog'",
+        "language": "Portuguese"
+    },
+    {
+        "instruction": "Translate into Italian characters.",
+        "input": "Write a Python program that uses the function \"get_name\" to ask the user for their full name and then prints it back to them.",
+        "language": "Italian"
+    },
+    {
+        "instruction": "Change the following English input text into Spanish.",
+        "input": "Write a Python function to generate a random password with length 8 containing any combination of upper and lowercase letters, numbers, and symbols.",
+        "language": "Spanish"
+    },
+    {
+        "instruction": "Rewrite this input text in French.",
+        "input": "Write a code that takes a string and an integer as arguments and returns the number of words in the string that are of the provided length. : String: \"Hello World\"\nLength: 5",
+        "language": "French"
+    },
+    {
+        "instruction": "Change the following English input text into French.",
+        "input": "Write a code to normalize a given array of numbers between 0 and 1 where min = 0, max = 1 and every other number is proportional to it. : arr = [10, 20, 30, 25, 0]",
+        "language": "French"
+    },
+    {
+        "instruction": "Convert the following input text into Portuguese.",
+        "input": "You have been given a list of user details (Names, Addresses etc). Write a code to filter out the users whose age is more than 21. : user_details = [\n {'name': 'John Doe', 'age': 34, 'address': '123 Main Street'},\n {'name': 'Jane Doe', 'age': 18, 'address': '456 Wallaby Way'},\n {'name': 'Bob Smith', 'age': 21, 'address': '789 Ocean View'},\n]",
+        "language": "Portuguese"
+    },
+    {
+        "instruction": "Translate the text into Hindi.",
+        "input": "Write a Python program to create a function that takes two numbers as arguments and returns a list of all odd numbers between them. : start_range = 2\nend_range = 10",
+        "language": "Hindi"
+    },
+    {
+        "instruction": "Translate into Italian characters.",
+        "input": "Write a Java method that takes a string and returns a copy of the string with all lowercase letters replaced with uppercase letters. : mixed case",
+        "language": "Italian"
+    },
+    {
+        "instruction": "Translate into Italian.",
+        "input": "Write a JavaScript program to take an array of numbers, and return an array in which each element is the result of squaring the original. : [1,2,3,4]",
+        "language": "Italian"
+    },
+    {
+        "instruction": "Turn the input text into Arabic.",
+        "input": "Write a MongoDB query that retrieves the documents from the inventory collection where the quantity field is greater than 10.",
+        "language": "Arabic"
+    },
+    {
+        "instruction": "Translate the following text into Spanish.",
+        "input": "Write a SQL query to retrieve the names and addresses of customers from the \"customer\" table who live in the same city as the customer with ID 3.",
+        "language": "Spanish"
+    },
+    {
+        "instruction": "Convert the following input text into Chinese.",
+        "input": "Write a function that expects a string as a parameter and returns all the words in the string with the length greater than three : This is a test string",
+        "language": "Chinese"
+    },
+    {
+        "instruction": "Turn the input text into Hindi.",
+        "input": "Write a short JavaScript code snippet to detect a browser language and display a response message in that particular language.",
+        "language": "Hindi"
+    },
+    {
+        "instruction": "Translate the following text into Arabic.",
+        "input": "Here is a list of strings and a specific string pattern. Write a code to return a list of all strings that match the pattern. : strings = [\"abc\",\"bcd\",\"cde\",\"def\",\"efg\"]\npattern = \"?ef\"",
+        "language": "Arabic"
+    },
+    {
+        "instruction": "Translate the following text into Portuguese.",
+        "input": "Write a function that takes an integer parameter and find the maximum of the three numbers with the help of ternary operator.",
+        "language": "Portuguese"
+    },
+    {
+        "instruction": "Translate into Spanish.",
+        "input": "We have a list of numbers and a given sum. Write a program to determine if any two numbers from the list sum up to the given sum. : [1,2,3,4], 6",
+        "language": "Spanish"
+    },
+    {
+        "instruction": "Translate the text into Italian.",
+        "input": "Write a Python function that takes a list of strings as an input and returns a new list with the strings sorted by length.",
+        "language": "Italian"
+    },
+    {
+        "instruction": "Translate into Italian.",
+        "input": "Write a SQL query to display the customer name, contact number and purchase amount for customers who made a purchase above $500. : Table name: Customer",
+        "language": "Italian"
+    },
+    {
+        "instruction": "Convert the following input text into Chinese.",
+        "input": "Write a code to find the longest substring of given string with length greater than or equal to 2 without repeating letters. : string = \"abcdexyeffgghh\"",
+        "language": "Chinese"
+    },
+    {
+        "instruction": "Convert the following input text into French.",
+        "input": "Write an HTML page with a form which takes the input of an email address and a password and sends an email to the given address.",
+        "language": "French"
+    },
+    {
+        "instruction": "Convert the following input text into Spanish.",
+        "input": "Write a Python program to find the equilibrium index of an array. An index of an array is called equilibrium index if the sum of elements at lower indexes is equal to the sum of elements at higher indexes. : arr = [-7, 1, 9, -4, 3, 2]",
+        "language": "Spanish"
+    },
+    {
+        "instruction": "Translate the following text into Spanish.",
+        "input": "Write a Java program to print all the Armstrong numbers between 100 to 500. An Armstrong number is a number that is equal to the sum of its own digits each raised to the power of the total number of digits.",
+        "language": "Spanish"
+    },
+    {
+        "instruction": "Convert the following input text into German.",
+        "input": "Write a JavaScript function to check if a given input number is perfect or not. A perfect number is a number whose sum of divisors equals the number itself.",
+        "language": "German"
+    },
+    {
+        "instruction": "Translate into Spanish.",
+        "input": "Write a Python function that takes a list of strings as parameter and returns a dictionary with the strings as keys and the length of each string as value. : words = ['apple', 'banana', 'cat']",
+        "language": "Spanish"
+    },
+    {
+        "instruction": "Provide a Portuguese version of the input text.",
+        "input": "Write a function in Python to generate a list of numbers that is the square of all numbers between 1 and the number provided. : num = 10",
+        "language": "Portuguese"
+    },
+    {
+        "instruction": "Convert the following input text into Arabic.",
+        "input": "Write a regular expression to match a word, which has at least five letters and that only consists of lowercase alphabets.",
+        "language": "Arabic"
+    },
+    {
+        "instruction": "Rewrite this input text in Chinese.",
+        "input": "Write a function in Python that takes a character (i.e. a string of length 1) and returns True if it is a vowel, False otherwise.",
+        "language": "Chinese"
+    },
+    {
+        "instruction": "Convert into Arabic.",
+        "input": "Write a Python script to find all the numbers which are divisible by 7, but are not multiples of 5; between 2000 and 3200 (both included).",
+        "language": "Arabic"
+    },
+    {
+        "instruction": "Translate the following text into Italian.",
+        "input": "Write a function to convert a given list of strings into a dictionary where the key is a string in the list, and the value is the frequency of the string in the list. : [\"hello\", \"hello\", \"world\", \"welcome\", \"hello\"]",
+        "language": "Italian"
+    },
+    {
+        "instruction": "Change the following English input text into Chinese.",
+        "input": "Write a function which takes a list of integers and returns an integer which is the product of all the integers in the list.",
+        "language": "Chinese"
+    },
+    {
+        "instruction": "Translate into French.",
+        "input": "Write an SQL query to produce an output which contains the name of the employee and the number of orders that employee has been responsible for.",
+        "language": "French"
+    },
+    {
+        "instruction": "Change the following English input text into Portuguese.",
+        "input": "Write a function to classify the input based on the following criteria: \nIf the input is positive, output \"positive\"; if the input is zero, output \"zero\"; if the input is negative, output \"negative\".",
+        "language": "Portuguese"
+    },
+    {
+        "instruction": "Change the following English input text into Spanish.",
+        "input": "Write a Python function that takes in a string and outputs a dictionary where the keys are the characters in the string and the values are the frequency of the characters in the string.",
+        "language": "Spanish"
+    },
+    {
+        "instruction": "Convert the following input text into Portuguese.",
+        "input": "Write a function in Python that takes an integer and returns a boolean value specifying whether the number is a prime number or not. : 9",
+        "language": "Portuguese"
+    },
+    {
+        "instruction": "Translate into Spanish characters.",
+        "input": "A website has a form with a textarea field of length 3 rows and 20 columns. Write code to check that the user doesn't exceed the character limit of the textarea.",
+        "language": "Spanish"
+    },
+    {
+        "instruction": "Translate into Italian.",
+        "input": "Write a MySQL query that retrieves all data from the table 'Sales' for the date range 01-04-2021 and 15-04-2021 using the date column.",
+        "language": "Italian"
+    },
+    {
+        "instruction": "Convert the following input text into Portuguese.",
+        "input": "Write a SQL query to find the rows in a table where the value of the 'parent_id' column is greater than the minimum value of the 'id' column.",
+        "language": "Portuguese"
+    },
+    {
+        "instruction": "Turn the input text into German.",
+        "input": "Write a JavaScript function that returns that number of elements from an array of numbers which sum up to a given target. : array = [2, 3, 7, 8, 10] \ntarget = 11",
+        "language": "German"
+    },
+    {
+        "instruction": "Convert the following input text into Arabic.",
+        "input": "Write a function in Python that takes a number n as its parameter and returns the sum of the squares of the first n natural numbers",
+        "language": "Arabic"
+    },
+    {
+        "instruction": "Rewrite this input text in Chinese.",
+        "input": "Write a function that takes an array of integers and returns an array of the same size with each element equal to the product of all the elements in the original array except itself. : [1, 2, 3]",
+        "language": "Chinese"
+    },
+    {
+        "instruction": "Translate the text into Arabic.",
+        "input": "Write an if-else statement in Java that checks if a given number is divisible by 3 and prints \"Divisible by 3\" if true, otherwise \"Not divisible\".",
+        "language": "Arabic"
+    },
+    {
+        "instruction": "Translate into Italian characters.",
+        "input": "Suppose a web page contains an unknown number of parameters. Write a function to count the number of parameters present in a given URL. : https://www.example.com?query=environment&limit=10&sort=descending",
+        "language": "Italian"
+    },
+    {
+        "instruction": "Provide a Spanish version of the input text.",
+        "input": "Write a Java program to create a class for a circle, with a parameter for the radius, and methods for calculating the area and circumference of a circle.",
+        "language": "Spanish"
+    },
+    {
+        "instruction": "Translate the following text into Chinese.",
+        "input": "Write a JavaScript program to create an array with the first element as the maximum and all other elements as the minimum value of the previous element. : let arr = [5, 4, 3, 2, 1];",
+        "language": "Chinese"
+    },
+    {
+        "instruction": "Convert into Hindi.",
+        "input": "Write a function that takes in 2 lists, reverses the elements of each list and combines the elements to output a single list. : list1 = [1,2,3]\nlist2 = [4,5,6]",
+        "language": "Hindi"
+    },
+    {
+        "instruction": "Convert into German.",
+        "input": "Write a function that takes two input parameters, a list and a number, and returns true if the number occurs in the list more than twice.",
+        "language": "German"
+    },
+    {
+        "instruction": "Convert into German.",
+        "input": "Write a line of MySQL query that selects all rows from a table called 'employees' where the salary is greater than 55000.",
+        "language": "German"
+    },
+    {
+        "instruction": "Rewrite this input text in Chinese.",
+        "input": "Write a function in Ruby that takes in two strings and returns a new string that contains both strings with a space in between them.",
+        "language": "Chinese"
+    },
+    {
+        "instruction": "Translate into Portuguese.",
+        "input": "Write a JavaScript program to check if a given string is a palindrome (i.e. reads the same left-to-right as right-to-left). : madam",
+        "language": "Portuguese"
+    },
+    {
+        "instruction": "Rewrite this input text in Hindi.",
+        "input": "Write a function that takes two strings and searches for all the occurrences of the first string in the second and returns the positions of the pattern within the string. : string1 = \"aa\"\nstring2 = \"aaaaaa\"",
+        "language": "Hindi"
+    },
+    {
+        "instruction": "Convert into Arabic.",
+        "input": "String concatenation is the process of combining two individual strings into one. Write a Python program to concatenate two strings using the + operator. : str1 = 'Hello'\nstr2 = 'World'",
+        "language": "Arabic"
+    },
+    {
+        "instruction": "Turn the input text into Italian.",
+        "input": "Write a function that takes an array of numbers and returns an array whose elements are the product of all the elements except the element at the current index. : arr = [2, 3, 4, 5]",
+        "language": "Italian"
+    },
+    {
+        "instruction": "Change the following English input text into Arabic.",
+        "input": "Write an SQL query to select the name and salary of employees in a table named 'employees' who have a salary between 2000 and 3000.",
+        "language": "Arabic"
+    },
+    {
+        "instruction": "Translate the following text into Portuguese.",
+        "input": "Write the code for a function that takes two parameters n and m and returns the sum of the first n odd integers starting with m.",
+        "language": "Portuguese"
+    },
+    {
+        "instruction": "Rewrite this input text in Arabic.",
+        "input": "Write a function in C that takes a user's input as a string and checks whether the string contains only alphabets or not.",
+        "language": "Arabic"
+    },
+    {
+        "instruction": "Change the following English input text into German.",
+        "input": "Write a class in Python to represent a division with two integers and the following operations: addition, subtraction, multiplication and division.",
+        "language": "German"
+    },
+    {
+        "instruction": "Translate into Chinese.",
+        "input": "Write an SQL query to select the name and salary of all employees from the 'employees' table who are earning more than 50000.",
+        "language": "Chinese"
+    },
+    {
+        "instruction": "Convert into Italian.",
+        "input": "Write a class in Python for representing a rectangle. This class should store the length and width of the rectangle, and be able to compute its area.",
+        "language": "Italian"
+    },
+    {
+        "instruction": "Translate into Hindi.",
+        "input": "Write a C program to print the numbers from 1 to 100, with the following conditions:\n\nif the number is divisible by 2, print \"fizz\"\nif the number is divisible by 3, print \"buzz\"\nif the number is divisible by both 2 and 3, print \"fizzbuzz\"",
+        "language": "Hindi"
+    },
+    {
+        "instruction": "Translate into French characters.",
+        "input": "Write a function in Python that takes two parameters, a list of integers and a target integer. The function should return the number of times the target integer appears in the list. : list = [12, 4, 1, 18, 7, 15, 6, 11, 4]\ntarget = 4",
+        "language": "French"
+    },
+    {
+        "instruction": "Translate into Portuguese characters.",
+        "input": "Write a function that takes two strings as input and returns a join of both strings as a single string, with the second string in the middle. : string1 = \"Hello\"\nstring2 = \"World\"",
+        "language": "Portuguese"
+    },
+    {
+        "instruction": "Change the following English input text into Hindi.",
+        "input": "Write a function in Python to implement a linear search algorithm. The algorithm should return the index of the number in the array if found, otherwise -1. : data = [7, 13, 11, 9, 12]\nsearch_num = 9",
+        "language": "Hindi"
+    },
+    {
+        "instruction": "Convert the following input text into Arabic.",
+        "input": "Write a Python function to check if a number is perfect or not. A number is said to be a perfect number if its sum of divisors is equal to itself.",
+        "language": "Arabic"
+    },
+    {
+        "instruction": "Convert the following input text into Chinese.",
+        "input": "Write an SQL query to select the number of employees in each department, sorted by the department name in ascending order.",
+        "language": "Chinese"
+    },
+    {
+        "instruction": "Provide a Italian version of the input text.",
+        "input": "Write a method in Python which takes a positive integer and returns the sum of squares of all numbers smaller than the given number. : 5",
+        "language": "Italian"
+    },
+    {
+        "instruction": "Change the following English input text into Italian.",
+        "input": "Write a JavaScript code that randomly generates a 2D array of size m X n, wherein each element has a random value between 0 and 5.",
+        "language": "Italian"
+    },
+    {
+        "instruction": "Convert the following input text into Chinese.",
+        "input": "Write a function that takes two arrays and returns a new array with all the items of the first array followed by all the items of the second array. : array1 = [1, 2, 3] \narray2 = [4, 5, 6]",
+        "language": "Chinese"
+    },
+    {
+        "instruction": "Translate into Arabic.",
+        "input": "Write a function that takes two strings as input,one being a base string and other being a sub-string and returns True if sub-string appears in base string and False otherwise. : Base string = \"I am a coding enthusiast\"\nSub-string = \"coding\"",
+        "language": "Arabic"
+    },
+    {
+        "instruction": "Translate into German.",
+        "input": "Write a Ruby method that takes an array of strings as a parameter, and returns a string with the elements of the array sorted and separated by commas. : ['cat', 'dog', 'bird', 'bat']",
+        "language": "German"
+    },
+    {
+        "instruction": "Rewrite this input text in Hindi.",
+        "input": "Write code to create a list of tuples that contains all the possible combinations of two elements taken from two different lists. : list1 = [1, 2, 3, 4]\nlist2 = [5, 6, 7, 8]",
+        "language": "Hindi"
+    },
+    {
+        "instruction": "Provide a French version of the input text.",
+        "input": "Write a function that takes two parameters, an array of integers and an integer value, and returns the number of occurrences of the given value in the array. : input_array = [1, 2, 3, 2, 1]\ninput_value = 2",
+        "language": "French"
+    },
+    {
+        "instruction": "Translate the following text into French.",
+        "input": "Write a function that takes a string, a key and a value as parameters and replaces all occurrences of the key with the value in the string. : s = \"This is a sample sentence with some keys to replace.\"\nkey = \"keys\"\nvalue = \"words\"",
+        "language": "French"
+    },
+    {
+        "instruction": "Change the following English input text into Spanish.",
+        "input": "Write an SQL query to insert a new record with values 'name': 'Jack', 'age': 25, 'address': 'New York' into a table named 'Employees'.",
+        "language": "Spanish"
+    },
+    {
+        "instruction": "Rewrite this input text in Chinese.",
+        "input": "Write a Python function to check if a given number is a prime number or not. A prime number is an integer greater than 1 which is not divisible by any other numbers. : 11",
+        "language": "Chinese"
+    },
+    {
+        "instruction": "Translate the following text into Portuguese.",
+        "input": "Write a JavaScript function that takes a string argument and returns a count of all the times the letter 'a' appears in the string.",
+        "language": "Portuguese"
+    },
+    {
+        "instruction": "Convert into French.",
+        "input": "Write a SQL query to create a table with three columns called A, B, and C, where the data type for each column is defined as string.",
+        "language": "French"
+    },
+    {
+        "instruction": "Change the following English input text into German.",
+        "input": "Write a Python program to fill a dictionary with key as a number and value as a string for square with {1: \"1\", 2: \"4\", 3: \"9\", ...}.",
+        "language": "German"
+    },
+    {
+        "instruction": "Rewrite this input text in German.",
+        "input": "Write a Python function which takes a number as an argument and print \"even\" if the number is even and print \"odd\" if the number is odd.",
+        "language": "German"
+    },
+    {
+        "instruction": "Convert the following input text into French.",
+        "input": "Write an HTML page that shows a table with the heading \"Famous Actors\" and columns for the actor's name, age, and nationality.",
+        "language": "French"
+    },
+    {
+        "instruction": "Convert the following input text into Chinese.",
+        "input": "Write a PHP function that takes in a two strings and returns true if the strings are anagrams, and false if they are not.",
+        "language": "Chinese"
+    },
+    {
+        "instruction": "Change the following English input text into Arabic.",
+        "input": "Write a code to generate a random pin which has 6 digits and should contain at least one lowercase, one uppercase and one numeric character.",
+        "language": "Arabic"
+    },
+    {
+        "instruction": "Translate the text into Arabic.",
+        "input": "Write a function that sorts an array of strings in ascending order based on the number of distinct characters in each string.",
+        "language": "Arabic"
+    },
+    {
+        "instruction": "Translate into Portuguese.",
+        "input": "Write a code to generate a random password containing at least one symbol, one number, one lowercase letter and one uppercase letter",
+        "language": "Portuguese"
+    },
+    {
+        "instruction": "Turn the input text into Spanish.",
+        "input": "Given the following list of strings:\n\nlist_str  = [\"one\", \"two\", \"three\", \"four\", \"five\"]\n\nWrite a program that prints out the strings in uppercase.",
+        "language": "Spanish"
+    },
+    {
+        "instruction": "Translate the text into German.",
+        "input": "Write a function in Python that takes in two lists and returns the lengths of the lists and the values that are common in both. : list1 = [1, 2, 3, 4, 6]\nlist2 = [2, 4, 8, 10]",
+        "language": "German"
+    },
+    {
+        "instruction": "Rewrite this input text in Portuguese.",
+        "input": "Write a function in JavaScript that takes two strings as arguments and checks if the characters in the first string form a subsequence of the characters in the second string.",
+        "language": "Portuguese"
+    },
+    {
+        "instruction": "Rewrite this input text in Chinese.",
+        "input": "Write a function in Java that takes an input string and changes the case of each letter to its opposite (i.e. upper case to lower case and vice versa). : String input = \"Hello World\";",
+        "language": "Chinese"
+    },
+    {
+        "instruction": "Turn the input text into German.",
+        "input": "Write a function to compare two strings and return the number of character positions at which the strings in the two strings differ from each other. : str1 = \"apple\"\nstr2 = \"animal\"",
+        "language": "German"
+    },
+    {
+        "instruction": "Convert into Hindi.",
+        "input": "Write an SQL query to select the names of employees and their salaries from a table named 'employees', in ascending order of the salaries.",
+        "language": "Hindi"
+    },
+    {
+        "instruction": "Provide a Portuguese version of the input text.",
+        "input": "Write a python program that takes a string as a parameter and prints the character at index 4 if the length of the string is greater than 4. : astring = \"Python\"",
+        "language": "Portuguese"
+    },
+    {
+        "instruction": "Convert the following input text into Hindi.",
+        "input": "Write a JavaScript program to convert a given number of seconds into the equivalent time in days, hours, minutes and seconds. : 15000",
+        "language": "Hindi"
+    }
+]

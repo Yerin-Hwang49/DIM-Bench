@@ -1,0 +1,402 @@
+[
+    {
+        "instruction": "Provide a proofread version of the input text.",
+        "input": "Write a code to generate a random password containing at least one symbol, one number, one lowercase letter and one uppercase letter"
+    },
+    {
+        "instruction": "Provide a version of the input text that has been reviewed for grammar and clarity.",
+        "input": "Write a JavaScript function to do the following: assign a value of \"true\" to a variable if the number is odd, and assign the value of \"false\" if the number is even. : Number: 6"
+    },
+    {
+        "instruction": "Provide a version of the input text that has been reviewed for grammar and clarity.",
+        "input": "Write a python program that takes a string as a parameter and prints the character at index 4 if the length of the string is greater than 4. : astring = \"Python\""
+    },
+    {
+        "instruction": "Generate a revised version of the input text with corrections for spelling and grammar.",
+        "input": "Write an SQL query to produce an output which contains the name of the employee and the number of orders that employee has been responsible for."
+    },
+    {
+        "instruction": "Generate a revised version of the input text with corrections for spelling and grammar.",
+        "input": "Write a Ruby function that takes two strings, s and t, as arguments and returns true if s is a substring of t, and false otherwise."
+    },
+    {
+        "instruction": "Produce a revised version of the input text that has been checked for any grammatical issues.",
+        "input": "Write a JavaScript function 'formatDate' which takes a date as string in the format \"YYYYMMDD\" and returns it in the format \"MM/DD/YYYY\" : date = \"20210320\""
+    },
+    {
+        "instruction": "Produce a revised version of the input text that has been checked for any grammatical issues.",
+        "input": "Write a JavaScript function that takes an array of numbers and a function as arguments and returns an array with the same numbers as the input, but sorted in ascending order. : [2, 4, 3, 1]"
+    },
+    {
+        "instruction": "Produce a revised version of the input text that has been checked for any grammatical issues.",
+        "input": "Write a code that takes a string and an integer as arguments and returns the number of words in the string that are of the provided length. : String: \"Hello World\"\nLength: 5"
+    },
+    {
+        "instruction": "Produce a revised version of the input text that has been checked for any grammatical issues.",
+        "input": "Write an if-else statement in Java that checks if a given number is divisible by 3 and prints \"Divisible by 3\" if true, otherwise \"Not divisible\"."
+    },
+    {
+        "instruction": "Generate a proofread version of the provided input text.",
+        "input": "Write a code that takes a string and a character as an argument and counts the number of occurrences of that character in the string : Avengers: \"He brought the team together\"\nCharacter: t"
+    },
+    {
+        "instruction": "Generate a version of the input text that has been carefully checked for correctness and clarity.",
+        "input": "Write a function to classify the input based on the following criteria: \nIf the input is positive, output \"positive\"; if the input is zero, output \"zero\"; if the input is negative, output \"negative\"."
+    },
+    {
+        "instruction": "Generate a revised version of the input text with corrections for spelling and grammar.",
+        "input": "Write an if-else statement in JavaScript that prints 'positive' if a number is greater than 0 and 'negative' if a number is less than 0."
+    },
+    {
+        "instruction": "Generate a version of the input text that has been carefully checked for correctness and clarity.",
+        "input": "Write a function that takes two strings as input,one being a base string and other being a sub-string and returns True if sub-string appears in base string and False otherwise. : Base string = \"I am a coding enthusiast\"\nSub-string = \"coding\""
+    },
+    {
+        "instruction": "Produce a revised version of the input text that has been checked for any grammatical issues.",
+        "input": "Write a function that takes two strings as parameters and return a new string that has the characters of the second string appended to the first string. : \"hello\",\"world\""
+    },
+    {
+        "instruction": "Generate a revised version of the input text with corrections for spelling and grammar.",
+        "input": "Write a JavaScript program to create an array with the first element as the maximum and all other elements as the minimum value of the previous element. : let arr = [5, 4, 3, 2, 1];"
+    },
+    {
+        "instruction": "Offer a revised and proofread version of the given input text.",
+        "input": "Write a function to compare two strings and return the number of character positions at which the strings in the two strings differ from each other. : str1 = \"apple\"\nstr2 = \"animal\""
+    },
+    {
+        "instruction": "Provide a proofread version of the input text.",
+        "input": "Write a function that takes two arrays and returns a new array with all the items of the first array followed by all the items of the second array. : array1 = [1, 2, 3] \narray2 = [4, 5, 6]"
+    },
+    {
+        "instruction": "Provide a proofread version of the input text.",
+        "input": "Write a SQL query to retrieve the names and addresses of customers from the \"customer\" table who live in the same city as the customer with ID 3."
+    },
+    {
+        "instruction": "Generate a revised version of the input text with corrections for spelling and grammar.",
+        "input": "Write a JavaScript program to classify a given array of strings into two groups- one which contains elements that can be parsed into numbers and one which can't."
+    },
+    {
+        "instruction": "Generate a revised version of the input text with corrections for spelling and grammar.",
+        "input": "Write an algorithm in Java to check if a number is a prime number. A prime number is an integer greater than 1 that is only divisible by 1 and itself."
+    },
+    {
+        "instruction": "Generate a revised version of the input text with corrections for spelling and grammar.",
+        "input": "Write a Python program to fill a dictionary with key as a number and value as a string for square with {1: \"1\", 2: \"4\", 3: \"9\", ...}."
+    },
+    {
+        "instruction": "Offer a revised and proofread version of the given input text.",
+        "input": "Write a C program to print the numbers from 1 to 100, with the following conditions:\n\nif the number is divisible by 2, print \"fizz\"\nif the number is divisible by 3, print \"buzz\"\nif the number is divisible by both 2 and 3, print \"fizzbuzz\""
+    },
+    {
+        "instruction": "Provide a proofread version of the input text.",
+        "input": "Write a code that takes a list of strings and a string, and returns a list containing all strings from the given list that have the given string as a substring. : ['Hello', 'Hello, world', 'Bonjour', 'My name is John']\nString: 'lo'"
+    },
+    {
+        "instruction": "Produce a revised version of the input text that has been checked for any grammatical issues.",
+        "input": "Write a code to generate a random password consisting of 8 characters with atleast one lowercase letter, one uppercase letter and one number."
+    },
+    {
+        "instruction": "Generate a revised version of the input text with corrections for spelling and grammar.",
+        "input": "Write a function in Python which takes an array of integers and returns a list of all distinct pairs whose sum is equal to a given value. : arr = [1, 2, 3, 4, 5]\nvalue = 7"
+    },
+    {
+        "instruction": "Generate a revised version of the input text with corrections for spelling and grammar.",
+        "input": "Write a Python program to create a function that takes two numbers as arguments and returns a list of all odd numbers between them. : start_range = 2\nend_range = 10"
+    },
+    {
+        "instruction": "Generate a version of the input text that has been carefully checked for correctness and clarity.",
+        "input": "Write a JavaScript program to calculate the amount of money saved by an individual over 10 years given the annual deposits and annual interest rate. : deposits = $1000 and rate = 5%"
+    },
+    {
+        "instruction": "Generate a revised version of the input text with corrections for spelling and grammar.",
+        "input": "Write a Java method that takes a string and returns a copy of the string with all lowercase letters replaced with uppercase letters. : mixed case"
+    },
+    {
+        "instruction": "Produce a revised version of the input text that has been checked for any grammatical issues.",
+        "input": "Write a function in Python that takes two parameters, a list of integers and a target integer. The function should return the number of times the target integer appears in the list. : list = [12, 4, 1, 18, 7, 15, 6, 11, 4]\ntarget = 4"
+    },
+    {
+        "instruction": "Produce a revised version of the input text that has been checked for any grammatical issues.",
+        "input": "Write a JavaScript function to check if a given input number is perfect or not. A perfect number is a number whose sum of divisors equals the number itself."
+    },
+    {
+        "instruction": "Provide a proofread version of the input text.",
+        "input": "Write a Python program to print a dictionary where the keys are numbers between 1 and 15 (both included) and the values are square of keys."
+    },
+    {
+        "instruction": "Produce a revised version of the input text that has been checked for any grammatical issues.",
+        "input": "Write a Java program to create a class for a circle, with a parameter for the radius, and methods for calculating the area and circumference of a circle."
+    },
+    {
+        "instruction": "Provide a proofread version of the input text.",
+        "input": "Write a stack-based language for a simple calculator that can perform the following tasks: Add, subtract, multiply, and divide integers."
+    },
+    {
+        "instruction": "Offer a revised and proofread version of the given input text.",
+        "input": "Suppose you have a dictionary containing the records of some student marks. Write a Python program to calculate the average marks of all the students. : student_mark_dict = {\n    'John': [50, 70, 60],\n    'Harry': [20, 60, 80],\n    'Tom': [90, 70, 80] \n}"
+    },
+    {
+        "instruction": "Provide a version of the input text that has been reviewed for grammar and clarity.",
+        "input": "Write a piece of code to create a new dictionary with the same keys as an existing dictionary, but with the values multiplied by 2. : mydict = {'a': 1, 'b':2, 'c':3}"
+    },
+    {
+        "instruction": "Generate a proofread version of the provided input text.",
+        "input": "Write a method in Python which takes a positive integer and returns the sum of squares of all numbers smaller than the given number. : 5"
+    },
+    {
+        "instruction": "Offer a revised and proofread version of the given input text.",
+        "input": "Write Python code to print out an inverse dictionary where the original key becomes the value and the original value become the key. : original_dict = {'a':1, 'b':2, 'c':3}"
+    },
+    {
+        "instruction": "Generate a version of the input text that has been carefully checked for correctness and clarity.",
+        "input": "Write a Python function that takes two lists of equal length and creates a dictionary of the elements in each list that have the same index. : list_one = [1, 2, 3, 4]\nlist_two = [\"a\", \"b\", \"c\", \"d\"]"
+    },
+    {
+        "instruction": "Produce a revised version of the input text that has been checked for any grammatical issues.",
+        "input": "Write a Python function to create a dictionary from two given lists. The first list should be the keys and the second list should be the values."
+    },
+    {
+        "instruction": "Generate a version of the input text that has been carefully checked for correctness and clarity.",
+        "input": "Write a Python script to find all the numbers which are divisible by 7, but are not multiples of 5; between 2000 and 3200 (both included)."
+    },
+    {
+        "instruction": "Provide a proofread version of the input text.",
+        "input": "Write a function to implement the Levenshtein Distance algorithm. The Levenshtein Distance algorithm calculates the minimum number of single-character edits (insertions, deletions, or substitutions) necessary to transform one string into another string. : \"cats\", \"dogs\""
+    },
+    {
+        "instruction": "Provide a version of the input text that has been reviewed for grammar and clarity.",
+        "input": "Write a SQL query to find the rows in a table where the value of the 'parent_id' column is greater than the minimum value of the 'id' column."
+    },
+    {
+        "instruction": "Generate a revised version of the input text with corrections for spelling and grammar.",
+        "input": "Write a function in Python that takes a string and a set of characters as inputs and removes all characters in the string that are in the set. : string = \"Hello, world!\"\ncharset = [\"o\", \"!\"]"
+    },
+    {
+        "instruction": "Provide a proofread version of the input text.",
+        "input": "Write a function that takes two parameters, a list and a number. If a number is found in the list, the function should return its index, else it should return -1. : [1, 2, 3, 4, 9], 2"
+    },
+    {
+        "instruction": "Generate a proofread version of the provided input text.",
+        "input": "Write a Python program to find all the Armstrong numbers between the given two numbers. An Armstrong number is a number such that the sum of its digits raised to the third power is equal to the number itself. : lower = 100\nupper = 2000"
+    },
+    {
+        "instruction": "Generate a version of the input text that has been carefully checked for correctness and clarity.",
+        "input": "Write a Python function that takes in a string and outputs a dictionary where the keys are the characters in the string and the values are the frequency of the characters in the string."
+    },
+    {
+        "instruction": "Generate a version of the input text that has been carefully checked for correctness and clarity.",
+        "input": "Write a C++ program that prints out the numbers from 1 to 100, with the exception of numbers divisible by 3 being replaced with \"Fizz\", and numbers divisible by 5 replaced with \"Buzz\"."
+    },
+    {
+        "instruction": "Provide a proofread version of the input text.",
+        "input": "Write a Python function to check if a given number is a prime number or not. A prime number is an integer greater than 1 which is not divisible by any other numbers. : 11"
+    },
+    {
+        "instruction": "Produce a revised version of the input text that has been checked for any grammatical issues.",
+        "input": "Write a function to check if a given number is an Armstrong number or not. An Armstrong number is a-number when the sum of the cubes of its own digits is equal to the number itself."
+    },
+    {
+        "instruction": "Generate a proofread version of the provided input text.",
+        "input": "Write a code to group the elements in a list into a dictionary with the list element as the key and the number of times the element is repeated in the list as the value. : [1, 2, 2, 2, 3, 3, 4, 4, 5]"
+    },
+    {
+        "instruction": "Generate a version of the input text that has been carefully checked for correctness and clarity.",
+        "input": "Write an SQL query that updates the values in the 'exampleTable' so that all the numbers in the 'number' column are increased by 10."
+    },
+    {
+        "instruction": "Provide a proofread version of the input text.",
+        "input": "Write a function in Python that takes two strings as input and returns a sorted version of the first string with all occurrences of the letters in the second string removed. : firstString = 'hello world'\nsecondString = 'lo'"
+    },
+    {
+        "instruction": "Produce a revised version of the input text that has been checked for any grammatical issues.",
+        "input": "Write a function in Ruby that takes in two strings and returns a new string that contains both strings with a space in between them."
+    },
+    {
+        "instruction": "Provide a proofread version of the input text.",
+        "input": "Write a function that takes a string, a key and a value as parameters and replaces all occurrences of the key with the value in the string. : s = \"This is a sample sentence with some keys to replace.\"\nkey = \"keys\"\nvalue = \"words\""
+    },
+    {
+        "instruction": "Offer a revised and proofread version of the given input text.",
+        "input": "Write a code to normalize a given array of numbers between 0 and 1 where min = 0, max = 1 and every other number is proportional to it. : arr = [10, 20, 30, 25, 0]"
+    },
+    {
+        "instruction": "Generate a proofread version of the provided input text.",
+        "input": "Write a code in SQL to select the employee information from 'employee' table where the salary is greater than 2000 and is less than 3000."
+    },
+    {
+        "instruction": "Provide a version of the input text that has been reviewed for grammar and clarity.",
+        "input": "Write a code to create a FizzBuzz game, that prints the numbers from 1 to 50, replacing all the numbers divisible by 3 with the word \"Fizz\" and the numbers divisible by 5 with the word \"Buzz\"."
+    },
+    {
+        "instruction": "Produce a revised version of the input text that has been checked for any grammatical issues.",
+        "input": "Write a JavaScript function that accepts two parameters - a number and a string - and returns a sentence with both parameters combined. : num=10;\nstr=\"apples\""
+    },
+    {
+        "instruction": "Provide a version of the input text that has been reviewed for grammar and clarity.",
+        "input": "Write a class in Python to represent a division with two integers and the following operations: addition, subtraction, multiplication and division."
+    },
+    {
+        "instruction": "Provide a version of the input text that has been reviewed for grammar and clarity.",
+        "input": "Write a function in Python to normalize a given string by removing white spaces, changing to lower case and replacing special characters with underscores. : \"Hello World!\""
+    },
+    {
+        "instruction": "Generate a version of the input text that has been carefully checked for correctness and clarity.",
+        "input": "Write a MySQL query to join employees and departments tables and retrieve records which have department_name='Sales and Marketing'."
+    },
+    {
+        "instruction": "Produce a revised version of the input text that has been checked for any grammatical issues.",
+        "input": "Suppose a functiona and a variable are already defined. Write a code statement to assign the value of the variable to the function. : function: my_function\nvariable: my_var"
+    },
+    {
+        "instruction": "Generate a version of the input text that has been carefully checked for correctness and clarity.",
+        "input": "Given the following list of strings:\n\nlist_str  = [\"one\", \"two\", \"three\", \"four\", \"five\"]\n\nWrite a program that prints out the strings in uppercase."
+    },
+    {
+        "instruction": "Generate a proofread version of the provided input text.",
+        "input": "Write a function in Python that takes two arguments, a list of strings and a letter, and returns the strings which contain the letter. : lst = [\"apple\",\"banana\",\"kiwi\",\"pear\"], letter = \"a\""
+    },
+    {
+        "instruction": "Produce a revised version of the input text that has been checked for any grammatical issues.",
+        "input": "String concatenation is the process of combining two individual strings into one. Write a Python program to concatenate two strings using the + operator. : str1 = 'Hello'\nstr2 = 'World'"
+    },
+    {
+        "instruction": "Generate a revised version of the input text with corrections for spelling and grammar.",
+        "input": "Write a MySQL query that retrieves all data from the table 'Sales' for the date range 01-04-2021 and 15-04-2021 using the date column."
+    },
+    {
+        "instruction": "Offer a revised and proofread version of the given input text.",
+        "input": "Write code that takes in two numeric variables x and y, and if x is divisible by y, it should print \"x is divisible by y\"Otherwise it should print \"x is not divisible by y\". : x = 9, y = 3"
+    },
+    {
+        "instruction": "Produce a revised version of the input text that has been checked for any grammatical issues.",
+        "input": "Write a function in Python that takes a sentence and a number as inputs, and returns the number of words in that sentence that are longer than the given number. : Sentence = \"Hello, this is a sentence\";\nNumber = 3;"
+    },
+    {
+        "instruction": "Generate a version of the input text that has been carefully checked for correctness and clarity.",
+        "input": "You have been given a list of numbers. Write a code to generate a new list of numbers containing only the even numbers from the original list. : numbers = [2, 3, 5, 6, 8, 9, 10]"
+    },
+    {
+        "instruction": "Produce a revised version of the input text that has been checked for any grammatical issues.",
+        "input": "Write a function that takes an array of integers and returns an array of the same size with each element equal to the product of all the elements in the original array except itself. : [1, 2, 3]"
+    },
+    {
+        "instruction": "Generate a revised version of the input text with corrections for spelling and grammar.",
+        "input": "Write a Java method that takes a string and an integer as input, and returns the string in reverse with the integer repeated at the end. : inputString: \"Hello\"\nnum: 3"
+    },
+    {
+        "instruction": "Generate a proofread version of the provided input text.",
+        "input": "Write a Python function to check if a number is perfect or not. A number is said to be a perfect number if its sum of divisors is equal to itself."
+    },
+    {
+        "instruction": "Generate a proofread version of the provided input text.",
+        "input": "Write a JavaScript function that takes two numbers and a mathematical operator as parameters and returns the result of the specified operation. : x = 6, y = 3, operator = '*'"
+    },
+    {
+        "instruction": "Generate a version of the input text that has been carefully checked for correctness and clarity.",
+        "input": "Write a JavaScript code for the following action: When the user types \"I'm hungry!\" in the text box, the system will show an alert saying \"Go make some food then!\"."
+    },
+    {
+        "instruction": "Provide a proofread version of the input text.",
+        "input": "Write a function that takes two strings and searches for all the occurrences of the first string in the second and returns the positions of the pattern within the string. : string1 = \"aa\"\nstring2 = \"aaaaaa\""
+    },
+    {
+        "instruction": "Provide a version of the input text that has been reviewed for grammar and clarity.",
+        "input": "You have been given a list of strings. Write a code to generate a new list containing only the strings with length less than 6 characters. : strings = ['Ready', 'Set', 'Go', 'Hello', 'Pizza', 'Book']"
+    },
+    {
+        "instruction": "Generate a version of the input text that has been carefully checked for correctness and clarity.",
+        "input": "Write a function in Python to implement a linear search algorithm. The algorithm should return the index of the number in the array if found, otherwise -1. : data = [7, 13, 11, 9, 12]\nsearch_num = 9"
+    },
+    {
+        "instruction": "Generate a version of the input text that has been carefully checked for correctness and clarity.",
+        "input": "Write a Java program to print all the Armstrong numbers between 100 to 500. An Armstrong number is a number that is equal to the sum of its own digits each raised to the power of the total number of digits."
+    },
+    {
+        "instruction": "Generate a proofread version of the provided input text.",
+        "input": "Write an if-else statement in C# that returns “Hello World!\" if the value of variable `x` is greater than 10, otherwise return “Goodbye World!”"
+    },
+    {
+        "instruction": "Provide a proofread version of the input text.",
+        "input": "Write a conditional statement that prints \"Welcome to my house\" when the user enters a positive number and \"Goodbye\" when the user enters a negative number. : number = 4"
+    },
+    {
+        "instruction": "Generate a proofread version of the provided input text.",
+        "input": "Write a function to compare two strings. The function should return true if the strings are equal and false if the strings are not equal. : string_1 = \"Hello\"\nstring_2 = \"World\""
+    },
+    {
+        "instruction": "Offer a revised and proofread version of the given input text.",
+        "input": "Write a function in Python which takes the information from the following dictionary and prints out the total price of all the items in it.\n §§ 1020 : my_dict = {\n  'item1': {'price': 20, 'quantity': 5},\n  'item2': {'price': 10, 'quantity': 3},\n}"
+    },
+    {
+        "instruction": "Offer a revised and proofread version of the given input text.",
+        "input": "Write a function that takes an array of numbers and returns an array whose elements are the product of all the elements except the element at the current index. : arr = [2, 3, 4, 5]"
+    },
+    {
+        "instruction": "Offer a revised and proofread version of the given input text.",
+        "input": "Write a SQL query that selects the first name, last name, and the full name (concatenation of first and last name) of all users in a customer table."
+    },
+    {
+        "instruction": "Produce a revised version of the input text that has been checked for any grammatical issues.",
+        "input": "Write an SQL query to retrieve all the columns from a table named 'customers' where their address includes the string \"Palm Street\"."
+    },
+    {
+        "instruction": "Offer a revised and proofread version of the given input text.",
+        "input": "Write a code to generate a random pin which has 6 digits and should contain at least one lowercase, one uppercase and one numeric character."
+    },
+    {
+        "instruction": "Generate a version of the input text that has been carefully checked for correctness and clarity.",
+        "input": "Assume that you want to create a directory called 'testDir' in the current working directory. Write the command that can be used to do this in Linux."
+    },
+    {
+        "instruction": "Provide a proofread version of the input text.",
+        "input": "Write the SQL query to find the product name, prices, ratings of all products with rating greater than 4 and prices lesser than 10."
+    },
+    {
+        "instruction": "Offer a revised and proofread version of the given input text.",
+        "input": "Write a function in Ruby that takes in two parameters, a string and an alphabetically sorted list of words, and returns true if the string is an anagram of a word in the list"
+    },
+    {
+        "instruction": "Provide a version of the input text that has been reviewed for grammar and clarity.",
+        "input": "Write a JavaScript code that takes in an array and returns an array of objects containing the original array elements and their frequency. : [3, 4, 3, 4, 5, 3]"
+    },
+    {
+        "instruction": "Generate a revised version of the input text with corrections for spelling and grammar.",
+        "input": "Write a function that takes three parameters; a list of strings, an index of integers, and an alphabet string. The function should return only the items from the list at the specified indexes using letters from the alphabet as keys. : list_of_strings = [\"Foo\", \"Bar\", \"Baz\"]\nindexes = [0,2]\nalphabet_string = \"abc123\""
+    },
+    {
+        "instruction": "Provide a proofread version of the input text.",
+        "input": "Write a function in Python that takes a number n as its parameter and returns the sum of the squares of the first n natural numbers"
+    },
+    {
+        "instruction": "Produce a revised version of the input text that has been checked for any grammatical issues.",
+        "input": "Write a Python program to find the equilibrium index of an array. An index of an array is called equilibrium index if the sum of elements at lower indexes is equal to the sum of elements at higher indexes. : arr = [-7, 1, 9, -4, 3, 2]"
+    },
+    {
+        "instruction": "Generate a proofread version of the provided input text.",
+        "input": "Write a function which takes a list and an additional argument, and returns the elements of the list which are greater than the argument. : list = [10, 20, 30, 40, 50, 60]\nargument = 25"
+    },
+    {
+        "instruction": "Generate a proofread version of the provided input text.",
+        "input": "Write a SQL query to create a table with three columns called A, B, and C, where the data type for each column is defined as string."
+    },
+    {
+        "instruction": "Offer a revised and proofread version of the given input text.",
+        "input": "Write a method 'addString' in Java that takes two strings as parameters and returns a single string that concatenates the two strings."
+    },
+    {
+        "instruction": "Provide a proofread version of the input text.",
+        "input": "Write a function in Python which takes a list of integers as an argument and returns a new list which contains the maximum value of each unique number in the input list. : intList = [1, 4, 2, 9, 3, 5, 1, 9]"
+    },
+    {
+        "instruction": "Produce a revised version of the input text that has been checked for any grammatical issues.",
+        "input": "Suppose you are designing a simple text editor. Write a C++ code to automatically detect and remove comments from a given input string."
+    },
+    {
+        "instruction": "Generate a proofread version of the provided input text.",
+        "input": "Write a Python function to calculate the sum of the areas of a given list of circles, where each circle is defined as a dictionary containing 'radius' and 'x' as keys. : [{'radius': 3, 'x': 5}, {'radius': 4, 'x': 7}, {'radius': 5, 'x': 9}]"
+    },
+    {
+        "instruction": "Offer a revised and proofread version of the given input text.",
+        "input": "A website has a form with a textarea field of length 3 rows and 20 columns. Write code to check that the user doesn't exceed the character limit of the textarea."
+    }
+]
